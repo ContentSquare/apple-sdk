@@ -42,8 +42,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ContentsquareSDK",
-            url: "https://github.com/ContentSquare/apple-sdk/releases/download/1.14.0/package.zip",
-            checksum: "27183672cf1f0f2d03a3d8c2e58f7d68a9d27bccde2188415993d11067e873cd"
+            url: "https://github.com/ContentSquare/apple-sdk/releases/download/1.14.1/package.zip",
+            checksum: "5ab976057abfd98c70b4a7199fdc707c61a44ee92871e722d7e362a020827ec3"
         ),
     ],
     swiftLanguageVersions: [.v5]

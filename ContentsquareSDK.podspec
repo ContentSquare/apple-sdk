@@ -1,10 +1,10 @@
 Pod::Spec.new do |s|
     s.name = 'ContentsquareSDK'
-    s.version = '1.14.0'
+    s.version = '1.14.1'
     s.summary = 'Contentsquare iOS SDK'
     s.homepage = 'https://docs.contentsquare.com/ios'
     s.author = { 'Contentsquare' => 'contact@contentsquare.com' }
-    s.source = { :http => "https://github.com/ContentSquare/apple-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '27183672cf1f0f2d03a3d8c2e58f7d68a9d27bccde2188415993d11067e873cd' }
+    s.source = { :http => "https://github.com/ContentSquare/apple-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '5ab976057abfd98c70b4a7199fdc707c61a44ee92871e722d7e362a020827ec3' }
     s.license = { :type => 'COMMERCIAL', :text => <<-LICENSE
                     The Content Square iOS SDK License 1.0
                         (c) Content Square SAS 2023
