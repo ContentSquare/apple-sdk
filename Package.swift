@@ -21,11 +21,11 @@ let package = Package(
             ]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ContentSquare/CS_iOS_SDK_DYNAMIC.git", exact: "4.54.0"),
+        .package(url: "https://github.com/ContentSquare/CS_iOS_SDK_DYNAMIC.git", exact: "4.53.5"),
         .package(url: "https://github.com/heap/heap-swift-core-sdk.git", exact: "0.10.1"),
-        .package(url: "https://github.com/heap/heap-ios-autocapture-sdk.git", exact: "0.12.0"),
-        .package(url: "https://github.com/ContentSquare/apple-core-sdk.git", exact: "0.2.5"),
-        .package(url: "https://github.com/ContentSquare/ios-ui-core-sdk.git", exact: "0.3.1"),
+        .package(url: "https://github.com/heap/heap-ios-autocapture-sdk.git", exact: "0.11.1"),
+        .package(url: "https://github.com/ContentSquare/apple-core-sdk.git", exact: "0.2.4"),
+        .package(url: "https://github.com/ContentSquare/ios-ui-core-sdk.git", exact: "0.2.1"),
         .package(url: "https://github.com/heap/heap-notification-autocapture-sdk.git", exact: "0.8.3"),
     ],
     targets: [
@@ -42,8 +42,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ContentsquareSDK",
-            url: "https://github.com/ContentSquare/apple-sdk/releases/download/1.14.1/package.zip",
-            checksum: "5ab976057abfd98c70b4a7199fdc707c61a44ee92871e722d7e362a020827ec3"
+            url: "https://github.com/ContentSquare/apple-sdk/releases/download/1.13.5/package.zip",
+            checksum: "55e699395772b4ef531eb6632fb188bbe0424d10176c9bb8267fdfed6aec3fb4"
         ),
     ],
     swiftLanguageVersions: [.v5]

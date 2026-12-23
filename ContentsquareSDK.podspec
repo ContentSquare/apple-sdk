@@ -1,10 +1,10 @@
 Pod::Spec.new do |s|
     s.name = 'ContentsquareSDK'
-    s.version = '1.14.1'
+    s.version = '1.13.5'
     s.summary = 'Contentsquare iOS SDK'
     s.homepage = 'https://docs.contentsquare.com/ios'
     s.author = { 'Contentsquare' => 'contact@contentsquare.com' }
-    s.source = { :http => "https://github.com/ContentSquare/apple-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '5ab976057abfd98c70b4a7199fdc707c61a44ee92871e722d7e362a020827ec3' }
+    s.source = { :http => "https://github.com/ContentSquare/apple-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '55e699395772b4ef531eb6632fb188bbe0424d10176c9bb8267fdfed6aec3fb4' }
     s.license = { :type => 'COMMERCIAL', :text => <<-LICENSE
                     The Content Square iOS SDK License 1.0
                         (c) Content Square SAS 2023
@@ -31,10 +31,10 @@ Pod::Spec.new do |s|
     s.requires_arc = true
     s.cocoapods_version = '>= 1.7.0'
   
-    s.ios.dependency 'CS_iOS_SDK', '4.54.0'
-    s.ios.dependency 'ContentsquareCore', '0.2.5'
-    s.ios.dependency 'ContentsquareUICore', '0.3.1'
+    s.ios.dependency 'CS_iOS_SDK', '4.53.5'
+    s.ios.dependency 'ContentsquareCore', '0.2.4'
+    s.ios.dependency 'ContentsquareUICore', '0.2.1'
     s.ios.dependency 'HeapSwiftCore', '0.10.1'
-    s.ios.dependency 'HeapIOSAutocapture', '0.12.0'
+    s.ios.dependency 'HeapIOSAutocapture', '0.11.1'
     s.ios.dependency 'HeapNotificationAutocapture', '0.8.3'
 end
